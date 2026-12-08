@@ -21,9 +21,7 @@
 .finder-features .service-card h3{margin:0 0 6px}
 .finder-features .service-card{flex-direction:column;align-items:flex-start;justify-content:flex-start!important;gap:14px;padding:18px;text-align:left!important}
 .finder-features .section-heading{text-align:left!important}
-.finder-features .services-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-@media(max-width:900px){.finder-features .services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:540px){.finder-features .services-grid{grid-template-columns:1fr}}
+.finder-features .services-grid{display:grid;grid-template-columns:repeat(4,minmax(180px,1fr));overflow-x:auto;padding-block:4px 8px}
 .finder-jump{margin-top:24px}
 .finder-screenshot{max-width:980px;margin:0 auto;text-align:center}
 .finder-screenshot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:16px}
@@ -68,7 +66,7 @@
   <section class="section-pad section-dark finder-features" aria-labelledby="finder-features-title">
     <div class="container"><div class="finder-info">
       <div class="section-heading"><h2 id="finder-features-title">Funciones del buscador</h2></div>
-      <div class="services-grid">
+      <div class="services-grid" role="group" aria-label="Tarjetas de funciones" tabindex="0">
         <article class="card service-card">
           <div class="icon"><i class="fa-solid fa-car-side" aria-hidden="true"></i></div>
           <div><h3>Búsqueda por vehículo o código</h3><p>Escribe una marca, un modelo o un código de proyecto. El año es opcional: si lo indicas, se muestran los proyectos que incluyen ese año o cuyo rango lo abarca.</p></div>
