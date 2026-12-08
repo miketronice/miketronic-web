@@ -1,70 +1,34 @@
 # Miketronic Web
 
-Web oficial de **Miketronic**, portfolio profesional centrado en electrónica automotriz, diagnosis, programación, reparación de módulos, cerrajería y tecnología aplicada al automóvil.
+Web oficial de **Miketronic**, portfolio profesional de electrónica automotriz, diagnosis, programación, reparación de módulos y cerrajería. El sitio usa HTML, CSS y JavaScript y se publica con GitHub Pages en un dominio personalizado.
 
-🌐 **Web:** https://miketronic.es/
+## Páginas
 
-## Estado del proyecto
+- [Inicio](https://miketronic.es/) — presentación, especialidades, proyectos, contenidos recientes y contacto.
+- [Servicios](https://miketronic.es/servicios/) — información ampliada sobre los servicios de electrónica automotriz.
+- [MT ODIS Project Finder](https://miketronic.es/mt-odis-project-finder/) — ficha del buscador offline de proyectos ODIS para vehículos del grupo VAG, con captura, funciones, requisitos y descarga para Windows. Las versiones del software tienen su [propio repositorio de publicaciones](https://github.com/miketronice/MT-OPF-Releases/releases).
+- [Electromecánikos](https://www.electromecanikos.es/) — proyecto externo de divulgación y contenido técnico enlazado desde la portada.
 
-**Versión final publicada y operativa.**
+## Estructura y mantenimiento
 
-La web está desplegada mediante **GitHub Pages** y utiliza `miketronic.es` como dominio personalizado. La página principal y la sección de servicios están preparadas para indexación en buscadores, con metadatos SEO, sitemap, robots.txt, datos estructurados y recursos sociales configurados.
+| Ruta | Contenido |
+| --- | --- |
+| [`index.html`](index.html) | Portada, tarjeta de MT ODIS Project Finder y sección de contacto. |
+| [`servicios/index.html`](servicios/index.html) | Página de servicios. La ruta anterior, `servicios.html`, redirige a `/servicios/`. |
+| [`mt-odis-project-finder/index.html`](mt-odis-project-finder/index.html) | Ficha del software, enlaces de descarga y metadatos de la página. |
+| [`styles.css`](styles.css), [`script.js`](script.js) e [`icons.js`](icons.js) | Estilos compartidos, interacciones e iconos SVG locales. |
+| [`content-config.js`](content-config.js) | Configuración de los contenidos destacados de la portada, incluida la galería de trabajos y el vídeo de YouTube. |
+| [`assets/`](assets/) | Imágenes, iconos, favicons y recursos de las páginas. |
+| [`sitemap.xml`](sitemap.xml), [`robots.txt`](robots.txt), [`site.webmanifest`](site.webmanifest) y [`CNAME`](CNAME) | Indexación, configuración del navegador y dominio personalizado. |
 
-## Secciones principales
+Para actualizar la descarga del software, comprueba el ejecutable en GitHub Releases y actualiza en la ficha el texto visible, el enlace y los datos estructurados de la versión. Si añades una página pública, incluye su URL canónica en el sitemap y revisa sus metadatos para buscadores y redes sociales.
 
-- **Inicio** — presentación de Miketronic y acceso a las principales áreas de la web.
-- **Sobre mí** — experiencia, especialización y enfoque profesional.
-- **Especialidades** — diagnosis y programación, reparación de módulos, cerrajería, multimedia, asistencia remota y contenido técnico.
-- **Proyectos** — Electromecánikos y MT Manager.
-- **Últimos contenidos** — trabajos recientes, YouTube y contenido técnico.
-- **Contacto y redes sociales** — acceso directo a los canales oficiales de Miketronic.
-- **Servicios** — página dedicada en https://miketronic.es/servicios/ con información ampliada sobre los servicios de electrónica automotriz.
+## Vista previa local
 
-## Características
+Desde la raíz del repositorio, inicia un servidor estático con Python 3.
 
-- Diseño responsive para escritorio y móvil.
-- Estética oscura y tecnológica propia de Miketronic.
-- Animación técnica de diagnosis y comunicación OBD en la portada.
-- Galerías y carruseles de trabajos e imágenes.
-- Iconos SVG locales y carga optimizada de recursos.
-- Imágenes WebP optimizadas.
-- SEO técnico con canonical, Open Graph, Twitter Cards y Schema.org.
-- `sitemap.xml` y `robots.txt` configurados.
-- Favicon e identidad visual para navegador y resultados de búsqueda.
-- Integración con GitHub Pages y dominio personalizado.
-
-## Estructura principal
-
-```text
-miketronic-web/
-├── index.html
-├── styles.css
-├── script.js
-├── content-config.js
-├── icons.js
-├── servicios/
-│   └── index.html
-├── servicios.html
-├── assets/
-├── sitemap.xml
-├── robots.txt
-├── site.webmanifest
-└── CNAME
+```sh
+python -m http.server 8000
 ```
 
-`servicios.html` se mantiene únicamente como compatibilidad y redirige a la URL canónica `/servicios/`.
-
-## Tecnologías
-
-Proyecto estático desarrollado con **HTML5, CSS3 y JavaScript**, sin frameworks ni dependencias pesadas. El objetivo es mantener una web rápida, sencilla de mantener y optimizada para GitHub Pages.
-
-## Proyectos relacionados
-
-- **Electromecánikos:** https://www.electromecanikos.es/
-- **MT Manager:** proyecto de software de gestión para profesionales del automóvil y pequeños talleres, actualmente en desarrollo.
-
-## Miketronic
-
-**Aprendo. Reparo. Evoluciono.**
-
-Más de 15 años de experiencia trabajando con sistemas electrónicos del automóvil y una filosofía basada en comprender, investigar y seguir evolucionando junto a la tecnología del sector.
+Abre [http://localhost:8000/](http://localhost:8000/) para comprobar las rutas y los recursos. La web se sirve directamente desde los archivos del repositorio y no requiere un paso de compilación.
