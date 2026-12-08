@@ -85,7 +85,6 @@ const applyProjectArtwork = (selector, imageUrl) => {
 
 const initProjectArtwork = () => {
   applyProjectArtwork('.project-art-one', 'assets/about/logo_electromecanikos.es_2.webp');
-  applyProjectArtwork('.project-art-two', '/assets/about/mt-odis-project-finder-icon.png');
 };
 
 const projectsSection = document.querySelector('#proyectos');

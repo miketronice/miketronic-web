@@ -19,9 +19,11 @@
 .finder-intro .finder-date{font-size:.875rem}
 .finder-features .service-card{border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
 .finder-features .service-card h3{margin:0 0 6px}
-.finder-features .service-card{align-items:flex-start}
+.finder-features .service-card{flex-direction:column;align-items:flex-start;justify-content:flex-start!important;gap:14px;padding:18px;text-align:left!important}
 .finder-features .section-heading{text-align:left!important}
-.finder-features .services-grid{grid-template-columns:1fr}
+.finder-features .services-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.finder-features .services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.finder-features .services-grid{grid-template-columns:1fr}}
 .finder-jump{margin-top:24px}
 .finder-screenshot{max-width:980px;margin:0 auto;text-align:center}
 .finder-screenshot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:16px}
