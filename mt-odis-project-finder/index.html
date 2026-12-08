@@ -20,18 +20,21 @@
 .finder-features .service-card{border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
 .finder-features .service-card h3{margin:0 0 6px}
 .finder-features .service-card{align-items:flex-start}
+.finder-features .section-heading{text-align:left!important}
+.finder-features .services-grid{grid-template-columns:1fr}
 .finder-jump{margin-top:24px}
 .finder-screenshot{max-width:980px;margin:0 auto;text-align:center}
 .finder-screenshot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:16px}
-.finder-screenshot figcaption{margin-top:12px;color:var(--muted);font-size:.875rem}
-.finder-screenshot a,.finder-info p a{color:var(--accent-2)}
+.finder-info p a{color:var(--accent-2)}
 .finder-info{max-width:960px;margin:0 auto}
 .finder-info h3{margin-bottom:6px}
 .finder-info p,.finder-info li{color:var(--muted)}
 .finder-info .btn{color:var(--text);margin:0}
 .finder-download-actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}
 .finder-brands{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:20px 0 0}
-.finder-brands li{padding:5px 12px;border:1px solid var(--line);border-radius:999px;color:var(--text)}
+.finder-brands li{padding:8px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.finder-brand-logo{display:block;width:56px;height:48px;border-radius:7px;background:url('/assets/about/mt-odis-project-finder-brands.png') var(--logo-position) 0 / 448px 48px no-repeat}
+.finder-brands + p{margin-top:24px}
 #descarga{scroll-margin-top:100px}
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
@@ -57,12 +60,11 @@
   </section>
   <div class="container">
     <figure class="finder-screenshot">
-      <a href="/assets/about/mt-odis-project-finder.png"><img src="/assets/about/mt-odis-project-finder.png" width="1340" height="968" loading="lazy" decoding="async" alt="Interfaz de MT ODIS Project Finder 2.1.0 con el buscador, las nueve marcas y los primeros resultados de Audi"></a>
-      <figcaption><a href="/assets/about/mt-odis-project-finder.png">Ver captura a tamaño completo</a></figcaption>
+      <img src="/assets/about/mt-odis-project-finder.png" width="1340" height="968" loading="lazy" decoding="async" alt="Interfaz de MT ODIS Project Finder 2.1.0 con el buscador, las nueve marcas y los primeros resultados de Audi">
     </figure>
   </div>
   <section class="section-pad section-dark finder-features" aria-labelledby="finder-features-title">
-    <div class="container">
+    <div class="container"><div class="finder-info">
       <div class="section-heading"><h2 id="finder-features-title">Funciones del buscador</h2></div>
       <div class="services-grid">
         <article class="card service-card">
@@ -82,13 +84,21 @@
           <div><h3>Catálogo local e interfaz bilingüe</h3><p>La base de datos y la consulta de VIN funcionan sin conexión. Puedes alternar entre español e inglés, y la aplicación recuerda el idioma en el equipo.</p></div>
         </article>
       </div>
-    </div>
+    </div></div>
   </section>
   <section class="section-pad" aria-labelledby="finder-brands-title">
     <div class="container"><div class="finder-info">
       <h2 id="finder-brands-title">Marcas incluidas</h2>
-      <ul class="finder-brands"><li>Audi</li><li>Bentley</li><li>Bugatti</li><li>Lamborghini</li><li>MAN</li><li>SEAT</li><li>Škoda</li><li>Volkswagen</li><li>Volkswagen Vehículos Comerciales</li></ul>
-      <h3>Cómo interpretar los resultados</h3>
+      <ul class="finder-brands" role="list">
+        <li><span class="finder-brand-logo" role="img" aria-label="Audi" style="--logo-position:0px"></span></li>
+        <li><span class="finder-brand-logo" role="img" aria-label="Bentley" style="--logo-position:-56px"></span></li>
+        <li><span class="finder-brand-logo" role="img" aria-label="Bugatti" style="--logo-position:-112px"></span></li>
+        <li><span class="finder-brand-logo" role="img" aria-label="Lamborghini" style="--logo-position:-168px"></span></li>
+        <li><span class="finder-brand-logo" role="img" aria-label="MAN" style="--logo-position:-224px"></span></li>
+        <li><span class="finder-brand-logo" role="img" aria-label="SEAT" style="--logo-position:-280px"></span></li>
+        <li><span class="finder-brand-logo" role="img" aria-label="Škoda" style="--logo-position:-336px"></span></li>
+        <li><span class="finder-brand-logo" role="img" aria-label="Volkswagen" style="--logo-position:-392px"></span></li>
+      </ul>
       <p>Si conoces el modelo pero dudas del año, empieza la búsqueda sin ese filtro. Añádelo después para reducir las coincidencias. Si tienes el VIN, úsalo para consultar los datos que la base local puede identificar. Contrasta los resultados con el vehículo, su equipamiento y los datos de ODIS instalados en el equipo de diagnosis.</p>
     </div></div>
   </section>
